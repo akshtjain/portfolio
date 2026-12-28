@@ -14,13 +14,6 @@ const projects = [
     link: null,
   },
   {
-    title: "Image Search at 10B Scale",
-    description:
-      "Multi-modal product search using OpenCLIP embeddings and FAISS vector similarity at 10 billion scale. Async Python backend with Redis caching and optional GPU acceleration.",
-    tech: "FastAPI · PyTorch · OpenCLIP · FAISS · Redis · AsyncPG",
-    link: null,
-  },
-  {
     title: "AI Chat Navigator",
     description:
       "Browser extension that adds floating index navigation to ChatGPT, Claude, Gemini, and Grok. Full-text search across providers, cross-device bookmark sync, and conversation export.",
