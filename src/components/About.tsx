@@ -1,27 +1,29 @@
 const experience = [
   {
-    role: "Founder",
+    role: "Founder & Lead Engineer",
     company: "Ekly.ai",
-    location: "Remote",
+    location: "Bangalore, India",
     period: "2026 — Present",
     highlights: [
-      "Building full-stack AI video platform — timeline editor, agentic editing, auto shorts creator",
-      "Claude-powered editor with 11 integrated tools for natural language video control",
-      "LangGraph-based script generation pipeline with AI video gen, voice cloning, and Remotion rendering",
-      "Multi-tenant SaaS architecture with Stripe billing, SSR + Lambda render pipeline",
+      "Architected a multi-tenant AI video platform serving 80+ image, video and audio models, used by 20+ studios",
+      "Engineered video generation as a durable state machine that resumes after crashes without double-charging",
+      "Built automatic failover between AI providers, with on-call alerts when a provider or model starts failing",
+      "Built a creative agent on Claude Managed Agents and MCP, with approval before paid renders and private memory",
+      "Launched a versioned public API, plus the credit ledger and usage-based billing on Stripe and Razorpay",
     ],
-    tech: "Next.js · FastAPI · Remotion · Claude AI · LangGraph · AWS · GCP · PostgreSQL",
+    tech: "FastAPI · Next.js · PostgreSQL · Celery · Redis · Claude · MCP · AWS · GCP",
   },
   {
     role: "Engineering Lead",
     company: "Canvas Plus",
     location: "Dubai, UAE",
-    period: "2025 — 2026",
+    period: "2025",
     highlights: [
-      "Built CRM + cloud dialer from scratch — migrated 4 call centers (300 users) from landlines",
-      "Architected monolithic backend with 12+ integrated services and 30+ database tables",
-      "Shipped AI-powered sales assistant for live customer rebuttal coaching",
-      "Stood up full observability stack: OpenTelemetry + self-hosted SigNoz on AWS",
+      "Led a CRM and cloud dialer from an empty repo to production, running 8 call centers with 1,000+ concurrent users",
+      "Hired and mentored the engineering team, then handed over a platform it could run without me",
+      "Replaced landline calling by integrating Yeastar and Avaya PBX systems",
+      "Architected a backend with 12+ integrated services, holding p99 latency under 400 ms",
+      "Shipped an AI assistant that helps agents answer customer objections during live calls",
     ],
     tech: "FastAPI · PostgreSQL · AWS · React · SQLAlchemy · OpenTelemetry",
   },
@@ -31,10 +33,11 @@ const experience = [
     location: "Bangalore, India",
     period: "2022 — 2025",
     highlights: [
-      "Migrated Rippling's payment infra from SVB to JPMC over a single weekend during the SVB collapse",
-      "Sole developer on JPMC payment rails integration — wires and ACH end-to-end",
-      "Expanded global wire coverage from USD to GBP, AUD, BRL, EUR with extensible frameworks",
-      "Built RBAC system for core internal tool used by every engineer at Rippling",
+      "Core engineer on the payments team behind payroll, moving billions of dollars a month for thousands of companies",
+      "Moved Rippling's payment infrastructure from SVB to JPMorgan Chase over a single weekend during the SVB collapse",
+      "Built the JPMorgan Chase integration for wires, drawdown wires and ACH as the solo developer",
+      "Expanded wires and global ACH from USD to GBP, AUD, BRL and EUR on a reusable framework",
+      "Built the access control system for the core internal tool used by every engineer at Rippling",
     ],
     tech: "Python · React · PostgreSQL · Payment Rails · CI/CD",
   },
@@ -56,7 +59,7 @@ const skillCategories = [
   { label: "Backend", items: "FastAPI, Django, Spring Boot, Node.js" },
   { label: "Frontend", items: "React, Next.js, Flutter, Tailwind" },
   { label: "Cloud & Data", items: "AWS, PostgreSQL, MongoDB, Redis" },
-  { label: "AI / ML", items: "GenAI, Deep Learning, Prompt Engineering" },
+  { label: "AI / ML", items: "Claude, MCP, Gemini, LangGraph, Prompt Engineering" },
   { label: "Tools", items: "Git, Docker, CI/CD, OpenTelemetry" },
 ];
 
@@ -132,7 +135,7 @@ export function About() {
             </div>
           </div>
           <div>
-            <h3 className="font-serif italic text-2xl text-fg">Recognition</h3>
+            <h3 className="font-serif italic text-2xl text-fg">Recognition &amp; Teaching</h3>
             <div className="mt-4 space-y-2 text-sm text-muted">
               <p>
                 <span className="text-fg">ICPC 2020&#8209;21</span> — Regionals
@@ -140,10 +143,19 @@ export function About() {
               </p>
               <p>
                 <span className="text-fg">Codeforces</span> — Candidate Master
-                (1917)
+                in college (peak 1940)
               </p>
               <p>
-                <span className="text-fg">VP, MACS&#8209;DTU</span> — Math
+                <span className="text-fg">Coding Ninjas</span> — Coding Teaching
+                Assistant, 2019
+              </p>
+              <p>
+                <span className="text-fg">Placewit</span> — Coding Instructor,
+                2021
+              </p>
+              <p>
+                <span className="text-fg">VP, MACS&#8209;DTU</span>{" "}
+                — Math
                 &amp; Computing Society
               </p>
             </div>
