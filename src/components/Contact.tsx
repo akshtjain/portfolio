@@ -19,7 +19,7 @@ export function Contact() {
         </div>
         <div className="mt-6">
           <a
-            href="https://linkedin.com/in/akshtjain"
+            href="https://www.linkedin.com/in/aksht-jain-b65175119/"
             target="_blank"
             rel="noopener noreferrer"
             className="link-hover text-sm text-muted transition-colors hover:text-fg"

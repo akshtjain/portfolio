@@ -15,7 +15,7 @@ export function Footer() {
             GitHub
           </a>
           <a
-            href="https://linkedin.com/in/akshtjain"
+            href="https://www.linkedin.com/in/aksht-jain-b65175119/"
             target="_blank"
             rel="noopener noreferrer"
             className="link-hover transition-colors hover:text-fg"

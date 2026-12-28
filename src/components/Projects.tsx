@@ -1,9 +1,16 @@
 const projects = [
   {
-    title: "LoanPilot",
+    title: "AgentPlane",
     description:
-      "AI-powered financial document analysis — PDFs, Excel, and images via OCR. LLM-hybrid pipeline using Claude for loan data extraction with interactive charts and bank analysis dashboards.",
-    tech: "Next.js · Claude API · Tesseract OCR · Recharts · Supabase",
+      "Managed-agent platform prototype. Define an agent in YAML, and Go workers run it in an isolated sandbox, stream its events, and meter usage per end user.",
+    tech: "Go · FastAPI · PostgreSQL · Redis · Docker · MCP",
+    link: null,
+  },
+  {
+    title: "iGen",
+    description:
+      "Mobile app for endless, branching AI video stories. Pick a direction, or say your own, and the next scene is generated from the last frame of the one before.",
+    tech: "Expo · React Native · Node.js · SQLite · ffmpeg",
     link: null,
   },
   {
@@ -23,7 +30,7 @@ const projects = [
   {
     title: "SmartSamadhan",
     description:
-      "Production HR suite with face-recognition attendance via Azure Face API. Multi-platform apps in React Native and Flutter, payroll calculation, leave management, and FCM push notifications.",
+      "Production HR suite with face-recognition attendance via Azure Face API. Multi-platform apps in React Native and Flutter, payroll calculation, leave management, and FCM push notifications. Shaped by interviews with 50+ shop owners and a review of 30+ competing products.",
     tech: "FastAPI · React Native · Flutter · Azure Face API · PostgreSQL",
     link: "https://smartsamadhan.com",
   },

@@ -18,16 +18,17 @@ export function Hero() {
           >
             Ekly.ai
           </a>{" "}
-          &mdash; AI&#8209;powered video editing.
+          &mdash; an AI&nbsp;video platform for studios.
         </p>
         <p className="animate-reveal delay-2 mt-4 max-w-lg text-base leading-relaxed text-muted">
           Previously shipped global payment rails at{" "}
-          <span className="text-fg">Rippling</span> and built a CRM from zero
-          as Engineering Lead at{" "}
+          <span className="text-fg">Rippling</span>{" "}
+          and led engineering on
+          a call&#8209;center platform with 1,000+ concurrent users at{" "}
           <span className="text-fg">Canvas&nbsp;Plus</span>.
         </p>
 
-        <div className="animate-reveal delay-3 mt-12 flex items-center gap-6 text-sm text-muted">
+        <div className="animate-reveal delay-3 mt-12 flex flex-wrap items-center gap-x-6 gap-y-3 text-sm text-muted">
           <a
             href="https://github.com/akshtjain"
             target="_blank"
@@ -38,7 +39,7 @@ export function Hero() {
           </a>
           <span className="text-line select-none">&middot;</span>
           <a
-            href="https://linkedin.com/in/akshtjain"
+            href="https://www.linkedin.com/in/aksht-jain-b65175119/"
             target="_blank"
             rel="noopener noreferrer"
             className="link-hover transition-colors hover:text-fg"
@@ -47,7 +48,7 @@ export function Hero() {
           </a>
           <span className="text-line select-none">&middot;</span>
           <a
-            href="https://codeforces.com/profile/akshtjain"
+            href="https://codeforces.com/profile/aksht226"
             target="_blank"
             rel="noopener noreferrer"
             className="link-hover transition-colors hover:text-fg"
